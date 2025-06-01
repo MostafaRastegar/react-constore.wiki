@@ -1,4 +1,4 @@
-<html><head></head><body><h1>📦 Installation &amp; Setup</h1>
+<html><head></head><body>
 <p>Getting started with React ConStore is incredibly simple. This guide will walk you through installation and basic setup for different environments.</p>
 <h2>🚀 Quick Installation</h2>
 <h3>NPM</h3>
