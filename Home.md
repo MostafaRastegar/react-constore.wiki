@@ -170,54 +170,6 @@ function Counter() {
 // 3. Components automatically sync! 🎉
 ```
 
-## 📚 Wiki Navigation
-
-### 🏁 Getting Started
-- **[[Installation & Setup](https://claude.ai/chat/Installation-Setup)](Installation-Setup)** - Get up and running in minutes
-- **[[Quick Start Guide](https://claude.ai/chat/Quick-Start-Guide)](Quick-Start-Guide)** - Your first React ConStore app
-- **[[Core Concepts](https://claude.ai/chat/Core-Concepts)](Core-Concepts)** - Understanding the fundamentals
-
-### 🎣 Hooks & API
-- **[[useStoreKey() Hook](https://claude.ai/chat/useStoreKey-Hook)](useStoreKey-Hook)** - Subscribe to single values
-- **[[useStoreKeys() Hook](https://claude.ai/chat/useStoreKeys-Hook)](useStoreKeys-Hook)** - Subscribe to multiple values  
-- **[[useStore() Hook](https://claude.ai/chat/useStore-Hook)](useStore-Hook)** - Subscribe to entire state
-- **[[Store API Reference](https://claude.ai/chat/Store-API-Reference)](Store-API-Reference)** - Direct store access methods
-
-### 🔧 Advanced Usage
-- **[[Advanced Patterns](https://claude.ai/chat/Advanced-Patterns)](Advanced-Patterns)** - Computed values, actions, middleware
-- **[[React 18+ Features](https://claude.ai/chat/React-18-Features)](React-18-Features)** - Concurrent features & automatic batching
-- **[[TypeScript Guide](https://claude.ai/chat/TypeScript-Guide)](TypeScript-Guide)** - Full type safety implementation
-
-### 🌐 Framework Integration
-- **[[Next.js Integration](https://claude.ai/chat/NextJS-Integration)](NextJS-Integration)** - App Router, SSR, and more
-- **[[React Native Support](https://claude.ai/chat/React-Native-Support)](React-Native-Support)** - Mobile app state management
-
-### 🔄 Migration & Comparison
-- **[[Migration Guide](https://claude.ai/chat/Migration-Guide)](Migration-Guide)** - From Redux, Zustand, Context API
-- **[[Bundle Size Comparison](https://claude.ai/chat/Bundle-Size-Comparison)](Bundle-Size-Comparison)** - Performance metrics
-- **[[When to Use vs Alternatives](https://claude.ai/chat/When-to-Use-vs-Alternatives)](When-to-Use-vs-Alternatives)** - Decision guide
-
-### 🛠️ [Best Practices](https://claude.ai/chat/Best-Practices) & Help
-- **[Best Practices](Best-Practices)** - Do's and don'ts
-- **[[Testing Guide](https://claude.ai/chat/Testing-Guide)](Testing-Guide)** - Unit and integration testing
-- **[[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)** - Common issues and solutions
-- **[[Performance Tips](https://claude.ai/chat/Performance-Tips)](Performance-Tips)** - Optimization strategies
-
-## 🔗 Quick Links
-
-- 📖 **[[GitHub Repository](https://github.com/mostafarastegar/react-constore)](https://github.com/mostafarastegar/react-constore)**
-- 📦 **[[NPM Package](https://www.npmjs.com/package/react-constore)](https://www.npmjs.com/package/react-constore)**
-- 🐛 **[[Issues & Support](https://github.com/mostafarastegar/react-constore/issues)](https://github.com/mostafarastegar/react-constore/issues)**
-- 💬 **[[Discussions](https://github.com/mostafarastegar/react-constore/discussions)](https://github.com/mostafarastegar/react-constore/discussions)**
-
-## 🆘 Need Help?
-
-- 📖 **Start with:** [[Quick Start Guide](https://claude.ai/chat/Quick-Start-Guide)](Quick-Start-Guide)
-- 🤔 **Migrating?** Check out [[Migration Guide](https://claude.ai/chat/Migration-Guide)](Migration-Guide)
-- 🐛 **Having issues?** See [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)
-- 💡 **Best practices:** Read our [[Best Practices](https://claude.ai/chat/Best-Practices)](Best-Practices) guide
-
----
 
 **Made with ❤️ for the React community**
 
