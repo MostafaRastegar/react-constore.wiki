@@ -862,17 +862,3 @@ interface AppState {
 
 const store = createStore<AppState>({ count: 0 });
 ```
-
-## 🎯 Next Steps
-
-Now that you have React ConStore installed and configured:
-
-1. **📖 Read the [[Quick Start Guide](https://claude.ai/chat/Quick-Start-Guide)](Quick-Start-Guide)** - Build your first app
-2. **🎣 Learn the [[useStoreKey() Hook](https://claude.ai/chat/useStoreKey-Hook)](useStoreKey-Hook)** - Most commonly used hook
-3. **🔧 Explore [[Core Concepts](https://claude.ai/chat/Core-Concepts)](Core-Concepts)** - Understand the fundamentals
-
----
-
-**Need help?** Check our [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) guide or [[open an issue](https://github.com/mostafarastegar/react-constore/issues)](https://github.com/mostafarastegar/react-constore/issues).
-
-← [[Back to Home](https://claude.ai/chat/Home)](Home) | [[Next: Quick Start Guide](https://claude.ai/chat/Quick-Start-Guide)](Quick-Start-Guide) →
